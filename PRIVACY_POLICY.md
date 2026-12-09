@@ -1,313 +1,147 @@
-# 📋 Gizlilik Politikası - Hydration Master 2025
+# Gizlilik Politikası – Hydration Master
 
-https://github.com/laydinci/PRIVACY_POLICY-1.md.git
+**Son güncelleme:** 9 Aralık 2026
+**Uygulama:** Hydration Master: Su Takibi (Android)
+**Paket adı:** com.hydrationmaster.hydration_master_2025
 
-**Son Güncelleme:** 1 Ocak 2025  
-**Uygulama Adı:** Hydration Master 2025  
-**Bundle ID:** com.hydrationmaster.hydration_master_2025
-
----
-
-## 🔒 Gizlilik Politikamız
-
-Hydration Master 2025 uygulamasını kullandığınız için teşekkür ederiz. Bu gizlilik politikası, uygulamamızın kişisel verilerinizi nasıl topladığını, kullandığını ve koruduğunu açıklar.
-
-## 📱 Toplanan Veriler
-
-### ✅ Toplanan Veriler
-Hydration Master 2025, aşağıdaki verileri toplar:
-
-- **Su Tüketim Verileri:** Günlük su içme miktarlarınız
-- **Hedef Ayarları:** Belirlediğiniz günlük su hedefleri
-- **İstatistikler:** Haftalık ve aylık su tüketim istatistikleriniz
-- **Başarı Verileri:** Kazandığınız rozetler ve başarılar
-- **Uygulama Ayarları:** Dil tercihi, tema seçimi gibi ayarlarınız
-
-### ❌ Toplanmayan Veriler
-Uygulamamız aşağıdaki verileri **TOPLAMAZ**:
-
-- Kişisel kimlik bilgileri (ad, soyad, e-posta, telefon)
-- Konum verileri
-- Sağlık verileri (hastalık, ilaç kullanımı)
-- Finansal bilgiler
-- İletişim listesi
-- Kamera veya mikrofon verileri
-
-## 💾 Veri Saklama
-
-### 📍 Saklama Yeri
-- **Tüm verileriniz cihazınızda saklanır**
-- **Bulut sunucularına yüklenmez**
-- **İnternet bağlantısı gerektirmez**
-
-### 🔐 Veri Güvenliği
-- Verileriniz cihazınızın yerel depolama alanında şifrelenmiş olarak saklanır
-- Uygulama dışından erişim mümkün değildir
-- Cihazınızın güvenlik ayarlarına bağlıdır
-
-## 🔄 Veri Kullanımı
-
-### 🎯 Kullanım Amaçları
-Topladığımız verileri şu amaçlarla kullanırız:
-
-- **Su tüketimi takibi:** Günlük hedeflerinizi takip etmek
-- **İstatistik oluşturma:** Haftalık ve aylık raporlar
-- **Başarı sistemi:** Rozet ve başarı hesaplamaları
-- **Hatırlatıcılar:** Su içme hatırlatıcıları göndermek
-- **Uygulama iyileştirme:** Kullanıcı deneyimini geliştirmek
-
-### 🚫 Kullanım Kısıtlamaları
-Verilerinizi şu amaçlarla **KULLANMAYIZ**:
-
-- Üçüncü taraflarla paylaşma
-- Pazarlama amaçlı kullanma
-- Kişiselleştirilmiş içerik sunma
-
-### 📺 Reklam Gösterimi
-Uygulamamızda reklam gösterimi yapılabilir:
-
-- **Reklam türleri:** Banner reklamlar, interstitial reklamlar
-- **Reklam sağlayıcıları:** Google AdMob
-- **Kişiselleştirme:** Reklamlar genel kullanıcı verilerine göre gösterilir
-- **Reklam tercihleri:** Ayarlardan reklam tercihlerinizi değiştirebilirsiniz
-
-## 📤 Veri Paylaşımı
-
-### ✅ Paylaşılan Veriler
-- **Reklam sağlayıcılarıyla sınırlı veri paylaşımı**
-- **Google AdMob ile reklam performansı verileri**
-- **Google Analytics ile anonim kullanım istatistikleri**
-- **Sosyal medya paylaşımları sadece sizin izninizle**
-
-### 🔗 Üçüncü Taraf Servisler
-Uygulamamız aşağıdaki üçüncü taraf servisleri kullanır:
-
-- **Google Play Services:** Bildirimler için (sadece cihazınızda)
-- **Android System:** Hatırlatıcılar için (sadece cihazınızda)
-- **Google AdMob:** Reklam gösterimi için
-- **Google Analytics:** Uygulama kullanım istatistikleri için
-
-## 🗑️ Veri Silme
-
-### 🧹 Otomatik Silme
-- Uygulama kaldırıldığında tüm veriler otomatik olarak silinir
-- Cihazınızın fabrika ayarlarına döndürülmesi durumunda veriler silinir
-
-### 🎛️ Manuel Silme
-Uygulama içinden verilerinizi silebilirsiniz:
-- **Ayarlar > Veri Yönetimi > Tüm Verileri Temizle**
-- **Ayarlar > Veri Yönetimi > Bugünkü Verileri Temizle**
-
-## 👶 Çocukların Gizliliği
-
-### 🛡️ Çocuk Koruması
-- Uygulamamız 13 yaş altı çocuklardan bilerek veri toplamaz
-- Ebeveyn izni olmadan çocuk verisi toplanmaz
-- Çocukların kişisel bilgileri korunur
-
-## 🌍 Uluslararası Veri Transferi
-
-### 📍 Veri Konumu
-- Tüm veriler cihazınızda saklanır
-- Uluslararası veri transferi yapılmaz
-- Yerel yasalara uygunluk sağlanır
-
-## 🔄 Gizlilik Politikası Güncellemeleri
-
-### 📝 Güncelleme Süreci
-- Bu politika gerektiğinde güncellenebilir
-- Önemli değişiklikler uygulama içinde bildirilir
-- Güncel politika her zaman uygulamada mevcuttur
-
-### 📅 Değişiklik Bildirimi
-- Önemli değişiklikler 30 gün önceden bildirilir
-- Uygulama güncellemeleriyle birlikte yeni politika yayınlanır
-
-## 📞 İletişim
-
-### 💬 Sorularınız İçin
-Bu gizlilik politikası hakkında sorularınız varsa:
-
-- **E-posta:** privacy@hydrationmaster.com
-- **Uygulama İçi:** Ayarlar > Yardım > İletişim
-
-### ⏰ Yanıt Süresi
-- E-posta yanıtları 48 saat içinde verilir
-- Acil durumlar için 24 saat içinde yanıt verilir
-
-## ⚖️ Yasal Haklar
-
-### 🛡️ Kullanıcı Hakları
-Aşağıdaki haklara sahipsiniz:
-
-- **Veri Erişimi:** Hangi verilerinizin toplandığını öğrenme
-- **Veri Düzeltme:** Yanlış verileri düzeltme
-- **Veri Silme:** Verilerinizi silme
-- **Veri Taşıma:** Verilerinizi başka bir uygulamaya aktarma
-- **İtiraz Hakkı:** Veri işlemeye itiraz etme
-
-### 🏛️ Yasal Uyumluluk
-Bu politika aşağıdaki yasalara uygun olarak hazırlanmıştır:
-
-- **KVKK (Türkiye):** Kişisel Verilerin Korunması Kanunu
-- **GDPR (AB):** Genel Veri Koruma Yönetmeliği
-- **CCPA (Kaliforniya):** Kaliforniya Tüketici Gizlilik Yasası
+*English version below.*
 
 ---
 
-## 📋 Privacy Policy - Hydration Master 2025
+## 1. Özet
 
-**Last Updated:** January 1, 2025  
-**App Name:** Hydration Master 2025  
-**Bundle ID:** com.hydrationmaster.hydration_master_2025
+Hydration Master'ı kullanmak için hesap açmanız gerekmez. Su kayıtlarınız, hedefiniz ve ayarlarınız yalnızca telefonunuzda saklanır; bize ait bir sunucuya gönderilmez. Uygulama reklam gösterir ve çökme raporu toplar; bu iki işlev için Google'ın hizmetleri bazı cihaz verilerini işler. Ayrıntılar aşağıdadır.
 
----
+## 2. Cihazınızda saklanan veriler
 
-## 🔒 Our Privacy Policy
+Aşağıdaki veriler yalnızca cihazınızda tutulur ve geliştiriciye iletilmez:
 
-Thank you for using Hydration Master 2025. This privacy policy explains how our app collects, uses, and protects your personal data.
+- İçecek kayıtlarınız (miktar, içecek türü, saat)
+- Günlük hedefiniz, seri ve başarı bilgileriniz
+- Hedef önerisi için girdiğiniz profil bilgileri (kilo, yaş, cinsiyet gibi)
+- Hatırlatma saatleri, dil, tema ve diğer ayarlar
 
-## 📱 Data We Collect
+Uygulama konumunuza, rehberinize, kameranıza veya mikrofonunuza erişmez.
 
-### ✅ Data We Collect
-Hydration Master 2025 collects the following data:
+**Yedekleme:** Ayarlar'dan verilerinizi bir dosyaya aktarabilirsiniz. Bu dosyayı nereye kaydedeceğinizi siz seçersiniz; dosya bize gönderilmez. Android'in kendi yedekleme özelliği açıksa uygulama verileri Google hesabınıza yedeklenebilir; bunu cihaz ayarlarınızdan yönetirsiniz.
 
-- **Water Intake Data:** Your daily water consumption amounts
-- **Goal Settings:** Your daily water intake goals
-- **Statistics:** Your weekly and monthly water consumption statistics
-- **Achievement Data:** Badges and achievements you earn
-- **App Settings:** Your language preferences, theme choices, etc.
+## 3. Üçüncü taraf hizmetleri
 
-### ❌ Data We Don't Collect
-Our app does **NOT** collect:
+### Google AdMob (reklamlar)
+Uygulama banner ve tam ekran reklam gösterir. Reklam göstermek, ölçmek ve kötüye kullanımı önlemek için Google şu verileri toplayıp işleyebilir: reklam kimliği, IP adresi (yaklaşık konum bu adresten çıkarılabilir), cihaz ve uygulama bilgileri, reklam etkileşimleri.
 
-- Personal identification information (name, email, phone)
-- Location data
-- Health data (diseases, medication use)
-- Financial information
-- Contact lists
-- Camera or microphone data
+- Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılara ilk açılışta bir izin ekranı gösterilir. Seçiminizi daha sonra **Ayarlar > Reklam gizlilik seçenekleri** bölümünden değiştirebilirsiniz.
+- Reklam kimliğinizi cihazınızın **Ayarlar > Google > Reklamlar** bölümünden sıfırlayabilir veya silebilirsiniz.
+- Google'ın verileri nasıl kullandığı: https://policies.google.com/technologies/partner-sites
 
-## 💾 Data Storage
+### Firebase Crashlytics (çökme raporları)
+Uygulama çöktüğünde hatayı düzeltebilmemiz için Google'ın Firebase Crashlytics hizmetine bir rapor gönderilir. Rapor şunları içerir: hatanın teknik ayrıntıları, cihaz modeli, Android sürümü, uygulama sürümü, çökme zamanı ve kurulum için rastgele üretilmiş bir kimlik. Su kayıtlarınız ve profil bilgileriniz raporda yer almaz.
 
-### 📍 Storage Location
-- **All your data is stored on your device**
-- **Not uploaded to cloud servers**
-- **Does not require internet connection**
+- Firebase gizlilik bilgileri: https://firebase.google.com/support/privacy
 
-### 🔐 Data Security
-- Your data is stored encrypted in your device's local storage
-- No access from outside the app
-- Depends on your device's security settings
+### Google Play Faturalandırma (uygulama içi satın alma)
+Reklamları kaldırma ve bağış satın alımları Google Play üzerinden yapılır. Ödeme bilgileriniz Google tarafından işlenir; kart veya ödeme bilgileriniz uygulamaya ya da geliştiriciye ulaşmaz. Uygulama yalnızca satın alımın yapılıp yapılmadığını öğrenir.
 
-## 🔄 How We Use Your Data
+## 4. Verilerin kullanım amacı
 
-### 🎯 Usage Purposes
-We use the data we collect for:
+- Su tüketiminizi, hedefinizi ve istatistiklerinizi göstermek
+- Hatırlatma bildirimleri göndermek (bildirimler cihazınızda üretilir)
+- Reklam göstermek
+- Çökmeleri tespit edip düzeltmek
 
-- **Water intake tracking:** To track your daily goals
-- **Statistics generation:** Weekly and monthly reports
-- **Achievement system:** Badge and achievement calculations
-- **Reminders:** To send water drinking reminders
-- **App improvement:** To enhance user experience
+Verilerinizi satmayız.
 
-### 🚫 Usage Restrictions
-We do **NOT** use your data for:
+## 5. Verilerin silinmesi
 
-- Sharing with third parties
-- Marketing purposes
-- Personalized content delivery
+- Kayıtlarınızı uygulama içinden tek tek silebilirsiniz.
+- Uygulamayı kaldırdığınızda veya cihazın **Ayarlar > Uygulamalar > Hydration Master > Depolama > Verileri temizle** bölümünü kullandığınızda cihazdaki tüm uygulama verileri silinir.
+- Çökme raporları Google tarafından en fazla 90 gün saklanır.
 
-### 📺 Advertising
-Our app may display advertisements:
+## 6. Çocuklar
 
-- **Ad types:** Banner ads, interstitial ads
-- **Ad providers:** Google AdMob
-- **Personalization:** Ads are shown based on general user data
-- **Ad preferences:** You can change your ad preferences in settings
+Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve onlardan bilerek veri toplamaz.
 
-## 📤 Data Sharing
+## 7. Haklarınız
 
-### ✅ Data We Share
-- **Limited data sharing with ad providers**
-- **Ad performance data with Google AdMob**
-- **Anonymous usage statistics with Google Analytics**
-- **Social media sharing only with your permission**
+KVKK ve GDPR kapsamında verilerinize erişme, düzeltilmesini veya silinmesini isteme ve işlenmesine itiraz etme hakkına sahipsiniz. Su kayıtlarınız yalnızca cihazınızda olduğu için bunları doğrudan uygulama içinden yönetebilirsiniz.
 
-### 🔗 Third-Party Services
-Our app uses the following third-party services:
+## 8. Değişiklikler
 
-- **Google Play Services:** For notifications (only on your device)
-- **Android System:** For reminders (only on your device)
-- **Google AdMob:** For ad display
-- **Google Analytics:** For app usage statistics
+Bu politika güncellenebilir. Güncel sürüm her zaman bu sayfada yer alır; tarih en üstte belirtilir.
 
-## 🗑️ Data Deletion
+## 9. İletişim
 
-### 🧹 Automatic Deletion
-- All data is automatically deleted when the app is uninstalled
-- Data is deleted when your device is factory reset
-
-### 🎛️ Manual Deletion
-You can delete your data from within the app:
-- **Settings > Data Management > Clear All Data**
-- **Settings > Data Management > Clear Today's Data**
-
-## 👶 Children's Privacy
-
-### 🛡️ Child Protection
-- Our app does not knowingly collect data from children under 13
-- No child data is collected without parental consent
-- Children's personal information is protected
-
-## 🌍 International Data Transfer
-
-### 📍 Data Location
-- All data is stored on your device
-- No international data transfer occurs
-- Compliance with local laws is maintained
-
-## 🔄 Privacy Policy Updates
-
-### 📝 Update Process
-- This policy may be updated as needed
-- Important changes are notified within the app
-- Current policy is always available in the app
-
-### 📅 Change Notification
-- Important changes are notified 30 days in advance
-- New policy is published with app updates
-
-## 📞 Contact
-
-### 💬 For Your Questions
-If you have questions about this privacy policy:
-
-- **Email:** privacy@hydrationmaster.com
-- **In-App:** Settings > Help > Contact
-
-### ⏰ Response Time
-- Email responses are provided within 48 hours
-- Emergency responses are provided within 24 hours
-
-## ⚖️ Legal Rights
-
-### 🛡️ User Rights
-You have the following rights:
-
-- **Data Access:** Learn what data is collected about you
-- **Data Correction:** Correct incorrect data
-- **Data Deletion:** Delete your data
-- **Data Portability:** Transfer your data to another app
-- **Right to Object:** Object to data processing
-
-### 🏛️ Legal Compliance
-This policy is prepared in compliance with:
-
-- **KVKK (Turkey):** Personal Data Protection Law
-- **GDPR (EU):** General Data Protection Regulation
-- **CCPA (California):** California Consumer Privacy Act
+Sorularınız için uygulamanın Google Play sayfasında yer alan geliştirici e-posta adresini kullanabilirsiniz.
 
 ---
 
-**© 2025 Hydration Master 2025. All rights reserved.**
+# Privacy Policy – Hydration Master
+
+**Last updated:** 9 December 2026
+**App:** Hydration Master Water Tracker (Android)
+**Package name:** com.hydrationmaster.hydration_master_2025
+
+## 1. Summary
+
+You do not need an account to use Hydration Master. Your drink entries, goal and settings are stored only on your phone and are not sent to any server of ours. The app shows ads and collects crash reports; for these two functions Google services process some device data. Details follow.
+
+## 2. Data stored on your device
+
+The following data stays on your device and is not sent to the developer:
+
+- Your drink entries (amount, drink type, time)
+- Your daily goal, streak and achievements
+- Profile details you enter for the goal recommendation (such as weight, age, sex)
+- Reminder hours, language, theme and other settings
+
+The app does not access your location, contacts, camera or microphone.
+
+**Backup:** You can export your data to a file from Settings. You choose where the file is saved; it is not sent to us. If Android's own backup feature is on, app data may be backed up to your Google account; you control this in your device settings.
+
+## 3. Third-party services
+
+### Google AdMob (ads)
+The app shows banner and full-screen ads. To serve and measure ads and to prevent abuse, Google may collect and process: advertising ID, IP address (from which an approximate location can be derived), device and app information, and ad interactions.
+
+- Users in the European Economic Area, the United Kingdom and Switzerland see a consent screen on first launch. You can change your choice later under **Settings > Ad privacy options**.
+- You can reset or delete your advertising ID in your device's **Settings > Google > Ads**.
+- How Google uses data: https://policies.google.com/technologies/partner-sites
+
+### Firebase Crashlytics (crash reports)
+When the app crashes, a report is sent to Google's Firebase Crashlytics service so that we can fix the problem. The report contains technical details of the error, device model, Android version, app version, time of the crash and a randomly generated installation ID. Your drink entries and profile details are not included.
+
+- Firebase privacy information: https://firebase.google.com/support/privacy
+
+### Google Play Billing (in-app purchases)
+The remove-ads purchase and donations are made through Google Play. Your payment details are processed by Google; card or payment information never reaches the app or the developer. The app only learns whether a purchase was made.
+
+## 4. How data is used
+
+- To show your water intake, goal and statistics
+- To send reminder notifications (generated on your device)
+- To show ads
+- To detect and fix crashes
+
+We do not sell your data.
+
+## 5. Deleting data
+
+- You can delete individual entries inside the app.
+- Uninstalling the app, or using **Settings > Apps > Hydration Master > Storage > Clear data** on your device, deletes all app data on the device.
+- Crash reports are kept by Google for up to 90 days.
+
+## 6. Children
+
+The app is not directed at children under 13 and does not knowingly collect data from them.
+
+## 7. Your rights
+
+Under KVKK and GDPR you have the right to access your data, to ask for it to be corrected or deleted, and to object to its processing. Because your drink entries exist only on your device, you can manage them directly in the app.
+
+## 8. Changes
+
+This policy may be updated. The current version is always on this page, with the date shown at the top.
+
+## 9. Contact
+
+For questions, please use the developer email address shown on the app's Google Play page.
